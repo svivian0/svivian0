@@ -1,6 +1,6 @@
 # Samuel Vivian
 
-A technician focused on infrastructure and continuously expanding technical knowledge.
+A technician focused on low level and continuously expanding technical knowledge.
 
 ## Tech Stack
 
