@@ -16,6 +16,8 @@ A technician focused on low level and continuously expanding technical knowledge
 
 - Functional programming
 - C programming
+- Clean Code
+- Software Architecture 
   
 ## Contact
 - My Website - https://svivian0.github.io/crows-site/
