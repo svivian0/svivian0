@@ -9,8 +9,8 @@ A technician focused on low level and continuously expanding technical knowledge
 - Python (FastAPI/Flask)
 - SQL database (MySQL)
 - Linux/Windows CLI
-- Hardware Support and PC Assembly/Repair
-- Computer's Network
+- Prompt Architecture
+- Hardware Support and Computer's Network
 
 **Currently Learning**
 
