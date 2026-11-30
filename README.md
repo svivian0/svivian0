@@ -15,7 +15,6 @@ A technician focused on AI and continuously expanding technical knowledge.
 **Currently Learning**
 
 - Functional programming
-- C programming
 - Clean Code
 - Software Architecture 
   
