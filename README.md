@@ -1,6 +1,6 @@
 # Samuel Vivian
 
-A technician focused on AI and continuously expanding technical knowledge.
+A technician focused on AI and IT infrastructure
 
 ## Tech Stack
 
